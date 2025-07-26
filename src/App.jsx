@@ -10,7 +10,7 @@ function App() {
 
     <div>
        <div>
-          <h1>Hello Team 17</h1>
+          <h1>Hello Team 17 ...</h1>
        </div>
     </div>
   
