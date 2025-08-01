@@ -1,0 +1,1 @@
+package com.vanaspati.authservice;
